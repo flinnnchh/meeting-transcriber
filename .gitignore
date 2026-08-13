@@ -1,0 +1,20 @@
+# Python & Environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Audio outputs
+*.wav
+*.mp3
+*.flac
+test_record.wav
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
